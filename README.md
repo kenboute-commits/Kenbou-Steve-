@@ -1,0 +1,6 @@
+[kenbou.html](https://github.com/user-attachments/files/22704435/kenbou.html)
+[style.css](https://github.com/user-attachments/files/22704434/style.css)
+[script.JS](https://github.com/user-attachments/files/22704433/script.JS)
+[kenbou.html](https://github.com/user-attachments/files/22704432/kenbou.html)
+![10](https://github.com/user-attachments/assets/ff93fc7d-5a79-4309-9ae3-6bad50d69259)
+![1](https://github.com/user-attachments/assets/2705ab6e-9244-4607-ab7f-63ea77562f48)
